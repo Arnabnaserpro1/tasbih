@@ -1,6 +1,6 @@
 // نسخة الكاش: غيّر الرقم ده مع كل نشر عشان المتصفح يجيب الملفات الجديدة.
-const CACHE = 'tasbih-v3';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const CACHE = 'tasbih-v4';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './quran.txt'];
 
 self.addEventListener('install', (event) => {
     event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
