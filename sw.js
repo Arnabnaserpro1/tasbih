@@ -1,5 +1,5 @@
 // نسخة الكاش: غيّر الرقم ده مع كل نشر عشان المتصفح يجيب الملفات الجديدة.
-const CACHE = 'tasbih-v2';
+const CACHE = 'tasbih-v3';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
